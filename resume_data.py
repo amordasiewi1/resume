@@ -122,10 +122,6 @@ resume = Resume(
                             "6DoF simulation improvements (C++, Python)."
                         ),
                         (
-                            "Generalized orbit maneuver formulation in trajectory optimization "
-                            "tooling (Julia)."
-                        ),
-                        (
                             "Extensively used Git (via GitLab) for version control."
                         ),
                     ],
